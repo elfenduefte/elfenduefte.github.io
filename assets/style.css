@@ -141,3 +141,26 @@ div.summary {
 header.v-toolbar {
   background-color: #BC9848 !important;
 }
+/* v-img that is laid out like a plain inline <img> */
+.v-image.inline-img {
+  display: inline-block;
+  max-width: none;
+}
+/* The picture of a v-img also covers its padding, so use margins instead */
+.v-image.float-half, .v-image.float-half-right {
+  width: calc(50% - 20px);
+  padding: 0;
+}
+.v-image.float-half {
+  margin-right: 10px;
+}
+.v-image.float-half-right {
+  margin-left: 10px;
+}
+.v-image.float-half.right {
+  margin-left: 10px;
+  margin-right: 0;
+}
+.v-image.inline-img.max300 {
+  max-width: 290px;
+}

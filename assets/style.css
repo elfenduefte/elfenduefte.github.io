@@ -22,10 +22,6 @@ section {
   text-shadow: 0 0 5px black;
 }
 .image {
-  height: 300px;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center center;
   border: 1px solid #ebebeb;
   cursor: pointer;
 }

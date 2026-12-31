@@ -935,9 +935,9 @@
                     <v-layout row wrap align-center>
                       <v-flex xs12 md3 v-for="(image, imageIndex) in galerieItems" :key="image.titelbild">
                         <v-card flat>
-                          <v-card-text class="text-center image" @click="goto(`#galerie_${image.titel.replace(/\s/g, '')}`)"
-                            :style="{ backgroundImage: 'url(' + image.titelbild + ')' }" :title="image.titel"
-                            :alt="image.titel"></v-card-text>
+                          <v-img class="image" :src="image.titelbild" height="300"
+                            @click="goto(`#galerie_${image.titel.replace(/\s/g, '')}`)"
+                            :title="image.titel" :alt="image.titel"></v-img>
                           <v-card-actions class="justify-center">
                             <v-btn text :href="`#galerie_${image.titel.replace(/\s/g, '')}`">{{image.titel}}</v-btn>
                           </v-card-actions>
